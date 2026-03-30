@@ -1,0 +1,7 @@
+{
+  "prompt": "Documentary photography style diptych composition combined into a single frame. On the left side, a dense 19th-century graveyard filled with small child-sized headstones packed closely together, weathered stone, overgrown grass, dim grey overcast sky. On the right side, a modern open green field under soft sunlight, empty and peaceful, with no graves present. The contrast between the two sides is stark and immediate. The left side feels heavy, crowded, and somber, while the right side feels open, quiet, and hopeful. Composition: clear vertical split, left dark and dense, right bright and minimal. Mood: transition from loss to relief. Color palette: desaturated greys and muted greens on the left, warm soft greens and pale golden light on the right. Photorealistic. No text, no labels, no numbers, no charts, no symbols.",
+  "model": "Banana (Gemini Imagen)",
+  "dataset_name": "Our World in Data - Child Mortality",
+  "dataset_url": "https://ourworldindata.org/child-mortality",
+  "insight": "Child mortality declined from around 40% in 1800 to less than 5% globally today."
+}
